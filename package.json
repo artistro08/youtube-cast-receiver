@@ -1,6 +1,10 @@
 {
   "name": "youtube-cast-receiver",
   "version": "0.4.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artistro08/youtube-cast-receiver.git"
+  },
   "description": "YouTube Cast Receiver for Steam Deck via Decky Loader",
   "type": "module",
   "scripts": {
